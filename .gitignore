@@ -1,0 +1,42 @@
+# ---- Build output ----
+build/
+build-*/
+out/
+bin/
+Debug/
+Release/
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.obj
+*.o
+*.a
+*.lib
+
+# ---- CMake ----
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+compile_commands.json
+install_manifest.txt
+
+# ---- Qt / IDEs ----
+*.user
+*.user.*
+CMakeLists.txt.user*
+.vs/
+.vscode/
+.idea/
+*.autosave
+
+# ---- OS / editor junk ----
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ---- Generated report intermediates ----
+docs/*.final.html
+docs/sources/*.final.html
